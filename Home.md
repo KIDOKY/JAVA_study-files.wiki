@@ -1,1 +1,1 @@
-Welcome to the JAVA_files wiki!
+JAVA_study 파일입니다.
